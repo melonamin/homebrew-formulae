@@ -6,5 +6,6 @@ brew tap melonamin/formulae
 
 # Currently On Tap
 
+* [Tidalock](https://github.com/amebalabs/tidalock) — Share desktops over Thunderbolt between Macs and Omarchy. Install with `brew install --cask melonamin/formulae/tidalock`.
 * [swiftlambda](https://github.com/melonamin/swiftlambda/) - AWS Lambda Swift functions made easy
 * [Esse](https://esse.ameba.co) - Esse. Swiss army knife of text transformation for iOS and macOS
