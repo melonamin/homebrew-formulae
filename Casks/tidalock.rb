@@ -1,6 +1,6 @@
 cask "tidalock" do
-  version "0.8.1"
-  sha256 "ab61888d32eeb4d360e94eb07bc55731eaa8864a288ffad7d56f1f26c2cb6619"
+  version "0.9.0"
+  sha256 "9339953332f94b702db8bf3ac46eaee1556eb62c4636cb7df9293ae45bd409c7"
 
   url "https://github.com/amebalabs/tidalock/releases/download/v#{version}/Tidalock.zip"
   name "Tidalock"
