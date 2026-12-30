@@ -1,8 +1,8 @@
 class Try < Formula
   desc "Fresh directories for every vibe - manage your experiment directories with style"
   homepage "https://github.com/melonamin/try"
-  url "https://github.com/melonamin/try/releases/download/v0.2.1/try-macos-universal.zip"
-  sha256 "da34f7d44464fc2d3f8e1ef6bfc0af3ae25932af4eba1e59a3ebb6ccc7aa2e15"
+  url "https://github.com/melonamin/try/releases/download/v0.2.3/try-macos-universal.zip"
+  sha256 "325e33eb48ec002d191f76854eb8fb39405e48ec8992a98ed03337dcfc923b3e"
   license "MIT"
 
   livecheck do
@@ -15,7 +15,6 @@ class Try < Formula
   end
 
   test do
-    assert_match "try - fresh directories for every vibe",
-                 shell_output("#{bin}/try --help")
+    assert_match version.to_s, shell_output("#{bin}/try --version")
   end
 end
